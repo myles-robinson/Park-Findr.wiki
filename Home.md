@@ -1,5 +1,7 @@
 Welcome to the Park-Findr wiki!
 
+I figure lets make the bodies of each of the pages first, and once we have the header/footer completely done from index_template.html we can copy and paste into the files. Otherwise it may become tedious to update any changes to the header/footer across all files for every change to keep consistency. - Vanessa
+
 Instructions for pages of stage 1:
 
 *************Each page already has an HTML and corresponding CSS in the repository **********
